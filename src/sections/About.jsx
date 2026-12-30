@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { FaGraduationCap, FaMapMarkerAlt, FaFileCode } from 'react-icons/fa';
 import shlokProfileImg from '../assets/shlok-profile.png';
+import shlokres from '../assets/shlokres.png';
 
 export default function About() {
   const containerVariants = {
@@ -48,7 +49,7 @@ export default function About() {
             {/* Glowing circular avatar profile photo */}
             <div className="w-20 h-20 sm:w-24 sm:h-24 rounded-full overflow-hidden border-2 border-purple-500/30 shadow-[0_0_15px_rgba(168,85,247,0.25)] hover:border-purple-500/60 hover:scale-105 duration-300 pointer-events-none select-none flex-shrink-0">
               <img 
-                src={shlokProfileImg} 
+                src={shlokres} 
                 alt="Shlok Katiyar Profile" 
                 className="w-full h-full object-cover object-center"
               />
